@@ -1,0 +1,11 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.vscode/
+
+# R
+renv/library/
+.Rhistory
+.RData
+.Rproj.user/
